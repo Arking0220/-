@@ -1,33 +1,40 @@
-
 import os
 import json
 import matplotlib.pyplot as plt
+from dotenv import load_dotenv
 
 from analyzer import load_logs, analyze_logs
 from virustotal import check_ip_virustotal
 
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+load_dotenv(os.path.join(BASE_DIR, ".env"))
+
+def send_telegram_test(message: str):
+    """Имитация отправки уведомления в тг"""
+    print("\n" + "=" * 50)
+    print("[TELEGRAM TEST] Отправка умедомления:")
+    print(message)
+    print("=" * 50 + "\n")
 
 def main():
-    # Получаем API-ключ
     api_key = os.getenv("VT_API_KEY")
 
     if not api_key:
-        print("Ошибка: API-ключ не найден!")
+        print("Ошибка: API-ключ не найден! Проверьте файл .env")
         return
 
-    # Создаём папки для результатов
-    os.makedirs("security_monitoring/reports", exist_ok=True)
+    reports_dir = os.path.join(BASE_DIR, "reports")
+    os.makedirs(reports_dir, exist_ok=True)
 
-    # Загружаем журналы
-    df = load_logs("security_monitoring/data/eve.json")
+    log_path = os.path.join(BASE_DIR, "data", "eve.json")
+    print(f"[*] Загрузка логов: {log_path}")
+    df = load_logs(log_path)
 
-    # Анализируем события
     suspicious_ips, dns_counts = analyze_logs(df)
 
     print("Количество событий:", len(df))
     print("Подозрительные IP:", suspicious_ips)
 
-    # Проверяем IP через VirusTotal
     threats = []
 
     for ip in suspicious_ips:
@@ -38,10 +45,8 @@ def main():
                 "ip": ip,
                 **result
             }
-
             threats.append(threat)
 
-    # Реагирование на угрозы
     blocked_ips = []
 
     for threat in threats:
@@ -54,7 +59,10 @@ def main():
         else:
             print(f"Предупреждение: {ip} подозрителен по данным Suricata.")
 
-    # Формирование JSON-отчёта
+    if blocked_ips:
+        msg = f" Обнаружено {len(blocked_ips)} опасных IP:\n" + "\n".join(f"* {ip}" for ip in blocked_ips)
+        send_telegram_test(msg)
+
     report = {
         "total_events": len(df),
         "suspicious_ips": list(suspicious_ips),
@@ -62,14 +70,11 @@ def main():
         "blocked_ips": blocked_ips
     }
 
-    with open(
-        "security_monitoring/reports/threat_report.json",
-        "w",
-        encoding="utf-8"
-    ) as file:
+    report_path = os.path.join(reports_dir, "threat_report.json")
+    with open(report_path, "w", encoding="utf-8") as file:
         json.dump(report, file, indent=4, ensure_ascii=False)
+    print(f"[+] JSON-отчёт создан: {report_path}")
 
-    # Построение графика
     plt.figure(figsize=(10, 5))
     dns_counts.plot(kind="bar")
 
@@ -80,15 +85,11 @@ def main():
     plt.xticks(rotation=45)
     plt.tight_layout()
 
-    plt.savefig(
-        "security_monitoring/reports/dns_activity.png",
-        dpi=300
-    )
+    chart_path = os.path.join(reports_dir, "dns_activity.png")
+    plt.savefig(chart_path, dpi=300)
+    plt.close()
+    print(f"[+] График сохранён: {chart_path}")
 
-    plt.show()
-
-    print("JSON-отчёт создан!")
-    print("График сохранён!")
     print("Работа программы завершена.")
 
 
