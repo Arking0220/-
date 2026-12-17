@@ -1,16 +1,133 @@
 {
-    "total_events": 4,
+    "total_events": 100,
     "suspicious_ips": [
-        "192.168.1.105"
+        "192.168.1.68",
+        "192.168.1.22",
+        "185.220.101.5",
+        "192.168.1.11",
+        "192.168.1.38",
+        "192.168.1.16",
+        "192.168.1.61",
+        "192.168.1.17",
+        "192.168.1.63",
+        "192.168.1.46",
+        "45.33.32.156",
+        "192.168.1.32",
+        "192.168.1.42",
+        "192.168.1.69",
+        "198.51.100.7"
     ],
     "threats": [
         {
-            "ip": "192.168.1.105",
+            "ip": "192.168.1.68",
             "malicious": 0,
             "suspicious": 0,
             "harmless": 56,
             "undetected": 36
+        },
+        {
+            "ip": "192.168.1.22",
+            "malicious": 0,
+            "suspicious": 0,
+            "harmless": 56,
+            "undetected": 36
+        },
+        {
+            "ip": "185.220.101.5",
+            "malicious": 11,
+            "suspicious": 5,
+            "harmless": 49,
+            "undetected": 27
+        },
+        {
+            "ip": "192.168.1.11",
+            "malicious": 0,
+            "suspicious": 0,
+            "harmless": 56,
+            "undetected": 36
+        },
+        {
+            "ip": "192.168.1.38",
+            "malicious": 0,
+            "suspicious": 0,
+            "harmless": 56,
+            "undetected": 36
+        },
+        {
+            "ip": "192.168.1.16",
+            "malicious": 0,
+            "suspicious": 1,
+            "harmless": 56,
+            "undetected": 35
+        },
+        {
+            "ip": "192.168.1.61",
+            "malicious": 0,
+            "suspicious": 0,
+            "harmless": 55,
+            "undetected": 37
+        },
+        {
+            "ip": "192.168.1.17",
+            "malicious": 0,
+            "suspicious": 0,
+            "harmless": 56,
+            "undetected": 36
+        },
+        {
+            "ip": "192.168.1.63",
+            "malicious": 0,
+            "suspicious": 0,
+            "harmless": 56,
+            "undetected": 36
+        },
+        {
+            "ip": "192.168.1.46",
+            "malicious": 0,
+            "suspicious": 1,
+            "harmless": 56,
+            "undetected": 35
+        },
+        {
+            "ip": "45.33.32.156",
+            "malicious": 2,
+            "suspicious": 0,
+            "harmless": 55,
+            "undetected": 35
+        },
+        {
+            "ip": "192.168.1.32",
+            "malicious": 0,
+            "suspicious": 0,
+            "harmless": 53,
+            "undetected": 39
+        },
+        {
+            "ip": "192.168.1.42",
+            "malicious": 0,
+            "suspicious": 0,
+            "harmless": 56,
+            "undetected": 36
+        },
+        {
+            "ip": "192.168.1.69",
+            "malicious": 0,
+            "suspicious": 0,
+            "harmless": 56,
+            "undetected": 36
+        },
+        {
+            "ip": "198.51.100.7",
+            "malicious": 0,
+            "suspicious": 0,
+            "harmless": 54,
+            "undetected": 38
         }
     ],
-    "blocked_ips": []
+    "blocked_ips": [
+        "185.220.101.5",
+        "192.168.1.16",
+        "192.168.1.46",
+        "45.33.32.156"
+    ]
 }
