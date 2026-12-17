@@ -1,4 +1,100 @@
-{"timestamp": "2026-12-13T10:00:00", "event_type": "dns", "src_ip": "192.168.1.10", "dest_ip": "8.8.8.8", "dns_query": "google.com"}
-{"timestamp": "2026-12-13T10:01:00", "event_type": "dns", "src_ip": "192.168.1.20", "dest_ip": "8.8.8.8", "dns_query": "example.com"}
-{"timestamp": "2026-12-13T10:02:00", "event_type": "alert", "src_ip": "192.168.1.105", "dest_ip": "192.168.1.1", "alert": "Suspicious network activity"}
-{"timestamp": "2026-12-13T10:03:00", "event_type": "dns", "src_ip": "192.168.1.105", "dest_ip": "8.8.8.8", "dns_query": "suspicious-domain.example"}
+{"timestamp": "2026-12-08T00:08:04.168504+0000", "event_type": "dns", "src_ip": "192.168.1.58", "dest_ip": "8.8.8.8", "dns": {"rrname": "youtube.com", "rcode": "NOERROR"}}
+{"timestamp": "2026-12-08T00:08:34.168504+0000", "event_type": "dns", "src_ip": "192.168.1.61", "dest_ip": "8.8.8.8", "dns": {"rrname": "stackoverflow.com", "rcode": "NOERROR"}}
+{"timestamp": "2026-12-08T00:08:58.168504+0000", "event_type": "dns", "src_ip": "192.168.1.61", "dest_ip": "8.8.8.8", "dns": {"rrname": "vk.com", "rcode": "NOERROR"}}
+{"timestamp": "2026-12-08T00:09:12.168504+0000", "event_type": "dns", "src_ip": "192.168.1.32", "dest_ip": "8.8.8.8", "dns": {"rrname": "stackoverflow.com", "rcode": "NOERROR"}}
+{"timestamp": "2026-12-08T00:09:39.168504+0000", "event_type": "dns", "src_ip": "192.168.1.44", "dest_ip": "8.8.8.8", "dns": {"rrname": "wikipedia.org", "rcode": "NOERROR"}}
+{"timestamp": "2026-12-08T00:09:48.168504+0000", "event_type": "dns", "src_ip": "192.168.1.20", "dest_ip": "8.8.8.8", "dns": {"rrname": "wikipedia.org", "rcode": "NOERROR"}}
+{"timestamp": "2026-12-08T00:10:21.168504+0000", "event_type": "dns", "src_ip": "192.168.1.32", "dest_ip": "8.8.8.8", "dns": {"rrname": "yandex.ru", "rcode": "NOERROR"}}
+{"timestamp": "2026-12-08T00:11:04.168504+0000", "event_type": "http", "src_ip": "192.168.1.20", "dest_ip": "93.184.216.143", "http": {"hostname": "stackoverflow.com", "method": "GET", "status": 200}}
+{"timestamp": "2026-12-08T00:11:05.168504+0000", "event_type": "http", "src_ip": "104.244.42.1", "dest_ip": "93.184.216.149", "http": {"hostname": "youtube.com", "method": "GET", "status": 200}}
+{"timestamp": "2026-12-08T00:11:07.168504+0000", "event_type": "dns", "src_ip": "192.168.1.54", "dest_ip": "8.8.8.8", "dns": {"rrname": "yandex.ru", "rcode": "NOERROR"}}
+{"timestamp": "2026-12-08T00:11:50.168504+0000", "event_type": "dns", "src_ip": "192.168.1.63", "dest_ip": "8.8.8.8", "dns": {"rrname": "google.com", "rcode": "NOERROR"}}
+{"timestamp": "2026-12-08T00:12:08.168504+0000", "event_type": "dns", "src_ip": "192.168.1.17", "dest_ip": "8.8.8.8", "dns": {"rrname": "vk.com", "rcode": "NOERROR"}}
+{"timestamp": "2026-12-08T00:12:31.168504+0000", "event_type": "dns", "src_ip": "192.168.1.12", "dest_ip": "8.8.8.8", "dns": {"rrname": "google.com", "rcode": "NOERROR"}}
+{"timestamp": "2026-12-08T00:13:02.168504+0000", "event_type": "alert", "src_ip": "185.220.101.5", "dest_ip": "198.51.100.7", "alert": {"signature": "ET SCAN SSH Bruteforce", "severity": 2, "category": "Attempted Information Leak"}}
+{"timestamp": "2026-12-08T00:13:24.168504+0000", "event_type": "alert", "src_ip": "192.168.1.38", "dest_ip": "8.8.8.80", "alert": {"signature": "ET SCAN SSH Bruteforce", "severity": 2, "category": "Attempted Information Leak"}}
+{"timestamp": "2026-12-08T00:13:58.168504+0000", "event_type": "dns", "src_ip": "104.244.42.1", "dest_ip": "8.8.8.8", "dns": {"rrname": "c2-server.evil", "rcode": "NOERROR"}}
+{"timestamp": "2026-12-08T00:14:16.168504+0000", "event_type": "http", "src_ip": "192.168.1.77", "dest_ip": "93.184.216.42", "http": {"hostname": "vk.com", "method": "GET", "status": 200}}
+{"timestamp": "2026-12-08T00:14:43.168504+0000", "event_type": "dns", "src_ip": "192.168.1.54", "dest_ip": "8.8.8.8", "dns": {"rrname": "microsoft.com", "rcode": "NOERROR"}}
+{"timestamp": "2026-12-08T00:15:07.168504+0000", "event_type": "http", "src_ip": "192.168.1.27", "dest_ip": "93.184.216.100", "http": {"hostname": "github.com", "method": "GET", "status": 200}}
+{"timestamp": "2026-12-08T00:15:36.168504+0000", "event_type": "dns", "src_ip": "45.33.32.156", "dest_ip": "8.8.8.8", "dns": {"rrname": "c2-server.evil", "rcode": "NOERROR"}}
+{"timestamp": "2026-12-08T00:16:21.168504+0000", "event_type": "dns", "src_ip": "192.168.1.69", "dest_ip": "8.8.8.8", "dns": {"rrname": "microsoft.com", "rcode": "NOERROR"}}
+{"timestamp": "2026-12-08T00:16:33.168504+0000", "event_type": "dns", "src_ip": "192.168.1.44", "dest_ip": "8.8.8.8", "dns": {"rrname": "youtube.com", "rcode": "NOERROR"}}
+{"timestamp": "2026-12-08T00:16:42.168504+0000", "event_type": "alert", "src_ip": "192.168.1.61", "dest_ip": "8.8.8.42", "alert": {"signature": "ET MALWARE C2 Beacon", "severity": 1, "category": "A Network Trojan was detected"}}
+{"timestamp": "2026-12-08T00:17:00.168504+0000", "event_type": "dns", "src_ip": "192.168.1.56", "dest_ip": "8.8.8.8", "dns": {"rrname": "wikipedia.org", "rcode": "NOERROR"}}
+{"timestamp": "2026-12-08T00:17:44.168504+0000", "event_type": "dns", "src_ip": "192.168.1.59", "dest_ip": "8.8.8.8", "dns": {"rrname": "vk.com", "rcode": "NOERROR"}}
+{"timestamp": "2026-12-08T00:17:54.168504+0000", "event_type": "http", "src_ip": "192.168.1.65", "dest_ip": "93.184.216.226", "http": {"hostname": "vk.com", "method": "GET", "status": 200}}
+{"timestamp": "2026-12-08T00:17:58.168504+0000", "event_type": "dns", "src_ip": "192.168.1.42", "dest_ip": "8.8.8.8", "dns": {"rrname": "stackoverflow.com", "rcode": "NOERROR"}}
+{"timestamp": "2026-12-08T00:18:31.168504+0000", "event_type": "dns", "src_ip": "192.168.1.79", "dest_ip": "8.8.8.8", "dns": {"rrname": "wikipedia.org", "rcode": "NOERROR"}}
+{"timestamp": "2026-12-08T00:19:00.168504+0000", "event_type": "alert", "src_ip": "192.168.1.68", "dest_ip": "8.8.8.147", "alert": {"signature": "ET EXPLOIT Apache Log4j RCE", "severity": 1, "category": "Attempted Administrator Privilege Gain"}}
+{"timestamp": "2026-12-08T00:19:03.168504+0000", "event_type": "dns", "src_ip": "192.168.1.76", "dest_ip": "8.8.8.8", "dns": {"rrname": "github.com", "rcode": "NOERROR"}}
+{"timestamp": "2026-12-08T00:19:21.168504+0000", "event_type": "dns", "src_ip": "192.168.1.74", "dest_ip": "8.8.8.8", "dns": {"rrname": "yandex.ru", "rcode": "NOERROR"}}
+{"timestamp": "2026-12-08T00:19:36.168504+0000", "event_type": "alert", "src_ip": "192.168.1.22", "dest_ip": "8.8.8.252", "alert": {"signature": "ET EXPLOIT Apache Log4j RCE", "severity": 1, "category": "Attempted Administrator Privilege Gain"}}
+{"timestamp": "2026-12-08T00:20:12.168504+0000", "event_type": "alert", "src_ip": "192.168.1.69", "dest_ip": "8.8.8.200", "alert": {"signature": "ET SCAN SSH Bruteforce", "severity": 2, "category": "Attempted Information Leak"}}
+{"timestamp": "2026-12-08T00:20:16.168504+0000", "event_type": "http", "src_ip": "192.168.1.26", "dest_ip": "93.184.216.172", "http": {"hostname": "yandex.ru", "method": "GET", "status": 200}}
+{"timestamp": "2026-12-08T00:20:17.168504+0000", "event_type": "alert", "src_ip": "192.168.1.38", "dest_ip": "8.8.8.191", "alert": {"signature": "ET MALWARE C2 Beacon", "severity": 1, "category": "A Network Trojan was detected"}}
+{"timestamp": "2026-12-08T00:20:19.168504+0000", "event_type": "dns", "src_ip": "192.168.1.60", "dest_ip": "8.8.8.8", "dns": {"rrname": "yandex.ru", "rcode": "NOERROR"}}
+{"timestamp": "2026-12-08T00:20:28.168504+0000", "event_type": "dns", "src_ip": "192.168.1.47", "dest_ip": "8.8.8.8", "dns": {"rrname": "google.com", "rcode": "NOERROR"}}
+{"timestamp": "2026-12-08T00:21:07.168504+0000", "event_type": "dns", "src_ip": "192.168.1.21", "dest_ip": "8.8.8.8", "dns": {"rrname": "youtube.com", "rcode": "NOERROR"}}
+{"timestamp": "2026-12-08T00:21:49.168504+0000", "event_type": "dns", "src_ip": "192.168.1.71", "dest_ip": "8.8.8.8", "dns": {"rrname": "stackoverflow.com", "rcode": "NOERROR"}}
+{"timestamp": "2026-12-08T00:21:59.168504+0000", "event_type": "alert", "src_ip": "192.168.1.17", "dest_ip": "8.8.8.2", "alert": {"signature": "ET EXPLOIT Apache Log4j RCE", "severity": 1, "category": "Attempted Administrator Privilege Gain"}}
+{"timestamp": "2026-12-08T00:22:05.168504+0000", "event_type": "dns", "src_ip": "192.168.1.16", "dest_ip": "8.8.8.8", "dns": {"rrname": "wikipedia.org", "rcode": "NOERROR"}}
+{"timestamp": "2026-12-08T00:22:09.168504+0000", "event_type": "alert", "src_ip": "192.168.1.69", "dest_ip": "8.8.8.63", "alert": {"signature": "ET SCAN SSH Bruteforce", "severity": 2, "category": "Attempted Information Leak"}}
+{"timestamp": "2026-12-08T00:22:15.168504+0000", "event_type": "dns", "src_ip": "104.244.42.1", "dest_ip": "8.8.8.8", "dns": {"rrname": "malware-c2.ru", "rcode": "NOERROR"}}
+{"timestamp": "2026-12-08T00:22:55.168504+0000", "event_type": "dns", "src_ip": "192.168.1.23", "dest_ip": "8.8.8.8", "dns": {"rrname": "microsoft.com", "rcode": "NOERROR"}}
+{"timestamp": "2026-12-08T00:23:20.168504+0000", "event_type": "dns", "src_ip": "192.168.1.35", "dest_ip": "8.8.8.8", "dns": {"rrname": "microsoft.com", "rcode": "NOERROR"}}
+{"timestamp": "2026-12-08T00:23:32.168504+0000", "event_type": "dns", "src_ip": "192.168.1.33", "dest_ip": "8.8.8.8", "dns": {"rrname": "youtube.com", "rcode": "NOERROR"}}
+{"timestamp": "2026-12-08T00:23:37.168504+0000", "event_type": "alert", "src_ip": "192.168.1.16", "dest_ip": "8.8.8.93", "alert": {"signature": "ET TROJAN Possible C2", "severity": 1, "category": "A Network Trojan was detected"}}
+{"timestamp": "2026-12-08T00:24:02.168504+0000", "event_type": "dns", "src_ip": "185.220.101.5", "dest_ip": "8.8.8.8", "dns": {"rrname": "malware-c2.ru", "rcode": "NOERROR"}}
+{"timestamp": "2026-12-08T00:24:12.168504+0000", "event_type": "alert", "src_ip": "192.168.1.61", "dest_ip": "8.8.8.93", "alert": {"signature": "ET TROJAN Possible C2", "severity": 1, "category": "A Network Trojan was detected"}}
+{"timestamp": "2026-12-08T00:24:57.168504+0000", "event_type": "alert", "src_ip": "192.168.1.63", "dest_ip": "8.8.8.239", "alert": {"signature": "ET MALWARE C2 Beacon", "severity": 1, "category": "A Network Trojan was detected"}}
+{"timestamp": "2026-12-08T00:25:02.168504+0000", "event_type": "dns", "src_ip": "192.168.1.55", "dest_ip": "8.8.8.8", "dns": {"rrname": "microsoft.com", "rcode": "NOERROR"}}
+{"timestamp": "2026-12-08T00:25:06.168504+0000", "event_type": "alert", "src_ip": "192.168.1.46", "dest_ip": "8.8.8.105", "alert": {"signature": "ET POLICY Suspicious User-Agent", "severity": 3, "category": "Potential Corporate Privacy Violation"}}
+{"timestamp": "2026-12-08T00:25:39.168504+0000", "event_type": "dns", "src_ip": "192.168.1.51", "dest_ip": "8.8.8.8", "dns": {"rrname": "youtube.com", "rcode": "NOERROR"}}
+{"timestamp": "2026-12-08T00:25:42.168504+0000", "event_type": "http", "src_ip": "192.168.1.33", "dest_ip": "93.184.216.40", "http": {"hostname": "yandex.ru", "method": "GET", "status": 200}}
+{"timestamp": "2026-12-08T00:26:16.168504+0000", "event_type": "dns", "src_ip": "192.168.1.38", "dest_ip": "8.8.8.8", "dns": {"rrname": "google.com", "rcode": "NOERROR"}}
+{"timestamp": "2026-12-08T00:26:22.168504+0000", "event_type": "http", "src_ip": "192.168.1.55", "dest_ip": "93.184.216.208", "http": {"hostname": "google.com", "method": "GET", "status": 200}}
+{"timestamp": "2026-12-08T00:26:29.168504+0000", "event_type": "alert", "src_ip": "198.51.100.7", "dest_ip": "45.33.32.156", "alert": {"signature": "ET SCAN SSH Bruteforce", "severity": 2, "category": "Attempted Information Leak"}}
+{"timestamp": "2026-12-08T00:26:57.168504+0000", "event_type": "dns", "src_ip": "192.168.1.28", "dest_ip": "8.8.8.8", "dns": {"rrname": "yandex.ru", "rcode": "NOERROR"}}
+{"timestamp": "2026-12-08T00:26:58.168504+0000", "event_type": "dns", "src_ip": "192.168.1.57", "dest_ip": "8.8.8.8", "dns": {"rrname": "github.com", "rcode": "NOERROR"}}
+{"timestamp": "2026-12-08T00:27:41.168504+0000", "event_type": "dns", "src_ip": "192.168.1.14", "dest_ip": "8.8.8.8", "dns": {"rrname": "youtube.com", "rcode": "NOERROR"}}
+{"timestamp": "2026-12-08T00:28:22.168504+0000", "event_type": "dns", "src_ip": "192.168.1.44", "dest_ip": "8.8.8.8", "dns": {"rrname": "wikipedia.org", "rcode": "NOERROR"}}
+{"timestamp": "2026-12-08T00:28:49.168504+0000", "event_type": "dns", "src_ip": "192.168.1.39", "dest_ip": "8.8.8.8", "dns": {"rrname": "microsoft.com", "rcode": "NOERROR"}}
+{"timestamp": "2026-12-08T00:28:56.168504+0000", "event_type": "dns", "src_ip": "192.168.1.59", "dest_ip": "8.8.8.8", "dns": {"rrname": "wikipedia.org", "rcode": "NOERROR"}}
+{"timestamp": "2026-12-08T00:29:19.168504+0000", "event_type": "dns", "src_ip": "185.220.101.5", "dest_ip": "8.8.8.8", "dns": {"rrname": "malware-c2.ru", "rcode": "NOERROR"}}
+{"timestamp": "2026-12-08T00:29:52.168504+0000", "event_type": "dns", "src_ip": "192.168.1.27", "dest_ip": "8.8.8.8", "dns": {"rrname": "stackoverflow.com", "rcode": "NOERROR"}}
+{"timestamp": "2026-12-08T00:30:07.168504+0000", "event_type": "dns", "src_ip": "192.168.1.54", "dest_ip": "8.8.8.8", "dns": {"rrname": "youtube.com", "rcode": "NOERROR"}}
+{"timestamp": "2026-12-08T00:30:20.168504+0000", "event_type": "dns", "src_ip": "185.220.101.5", "dest_ip": "8.8.8.8", "dns": {"rrname": "c2-server.evil", "rcode": "NOERROR"}}
+{"timestamp": "2026-12-08T00:30:31.168504+0000", "event_type": "http", "src_ip": "192.168.1.62", "dest_ip": "93.184.216.14", "http": {"hostname": "vk.com", "method": "GET", "status": 200}}
+{"timestamp": "2026-12-08T00:30:45.168504+0000", "event_type": "alert", "src_ip": "45.33.32.156", "dest_ip": "198.51.100.7", "alert": {"signature": "ET SCAN SSH Bruteforce", "severity": 2, "category": "Attempted Information Leak"}}
+{"timestamp": "2026-12-08T00:31:05.168504+0000", "event_type": "dns", "src_ip": "192.168.1.23", "dest_ip": "8.8.8.8", "dns": {"rrname": "stackoverflow.com", "rcode": "NOERROR"}}
+{"timestamp": "2026-12-08T00:31:20.168504+0000", "event_type": "http", "src_ip": "192.168.1.21", "dest_ip": "93.184.216.39", "http": {"hostname": "youtube.com", "method": "GET", "status": 200}}
+{"timestamp": "2026-12-08T00:31:30.168504+0000", "event_type": "dns", "src_ip": "192.168.1.74", "dest_ip": "8.8.8.8", "dns": {"rrname": "google.com", "rcode": "NOERROR"}}
+{"timestamp": "2026-12-08T00:31:41.168504+0000", "event_type": "dns", "src_ip": "192.168.1.54", "dest_ip": "8.8.8.8", "dns": {"rrname": "stackoverflow.com", "rcode": "NOERROR"}}
+{"timestamp": "2026-12-08T00:31:56.168504+0000", "event_type": "dns", "src_ip": "192.168.1.55", "dest_ip": "8.8.8.8", "dns": {"rrname": "stackoverflow.com", "rcode": "NOERROR"}}
+{"timestamp": "2026-12-08T00:32:37.168504+0000", "event_type": "dns", "src_ip": "192.168.1.69", "dest_ip": "8.8.8.8", "dns": {"rrname": "github.com", "rcode": "NOERROR"}}
+{"timestamp": "2026-12-08T00:32:48.168504+0000", "event_type": "dns", "src_ip": "192.168.1.42", "dest_ip": "8.8.8.8", "dns": {"rrname": "google.com", "rcode": "NOERROR"}}
+{"timestamp": "2026-12-08T00:33:02.168504+0000", "event_type": "http", "src_ip": "192.168.1.35", "dest_ip": "93.184.216.254", "http": {"hostname": "yandex.ru", "method": "GET", "status": 200}}
+{"timestamp": "2026-12-08T00:33:03.168504+0000", "event_type": "http", "src_ip": "192.168.1.52", "dest_ip": "93.184.216.228", "http": {"hostname": "github.com", "method": "GET", "status": 200}}
+{"timestamp": "2026-12-08T00:33:29.168504+0000", "event_type": "dns", "src_ip": "192.168.1.27", "dest_ip": "8.8.8.8", "dns": {"rrname": "wikipedia.org", "rcode": "NOERROR"}}
+{"timestamp": "2026-12-08T00:33:38.168504+0000", "event_type": "dns", "src_ip": "192.168.1.13", "dest_ip": "8.8.8.8", "dns": {"rrname": "youtube.com", "rcode": "NOERROR"}}
+{"timestamp": "2026-12-08T00:34:18.168504+0000", "event_type": "dns", "src_ip": "192.168.1.49", "dest_ip": "8.8.8.8", "dns": {"rrname": "microsoft.com", "rcode": "NOERROR"}}
+{"timestamp": "2026-12-08T00:34:34.168504+0000", "event_type": "alert", "src_ip": "192.168.1.42", "dest_ip": "8.8.8.190", "alert": {"signature": "ET MALWARE C2 Beacon", "severity": 1, "category": "A Network Trojan was detected"}}
+{"timestamp": "2026-12-08T00:35:04.168504+0000", "event_type": "dns", "src_ip": "192.168.1.24", "dest_ip": "8.8.8.8", "dns": {"rrname": "google.com", "rcode": "NOERROR"}}
+{"timestamp": "2026-12-08T00:35:31.168504+0000", "event_type": "http", "src_ip": "192.168.1.52", "dest_ip": "93.184.216.24", "http": {"hostname": "vk.com", "method": "GET", "status": 200}}
+{"timestamp": "2026-12-08T00:36:05.168504+0000", "event_type": "dns", "src_ip": "192.168.1.33", "dest_ip": "8.8.8.8", "dns": {"rrname": "github.com", "rcode": "NOERROR"}}
+{"timestamp": "2026-12-08T00:36:47.168504+0000", "event_type": "alert", "src_ip": "192.168.1.32", "dest_ip": "8.8.8.62", "alert": {"signature": "ET POLICY Suspicious User-Agent", "severity": 3, "category": "Potential Corporate Privacy Violation"}}
+{"timestamp": "2026-12-08T00:36:48.168504+0000", "event_type": "http", "src_ip": "198.51.100.7", "dest_ip": "93.184.216.247", "http": {"hostname": "microsoft.com", "method": "GET", "status": 200}}
+{"timestamp": "2026-12-08T00:37:33.168504+0000", "event_type": "dns", "src_ip": "192.168.1.31", "dest_ip": "8.8.8.8", "dns": {"rrname": "vk.com", "rcode": "NOERROR"}}
+{"timestamp": "2026-12-08T00:37:44.168504+0000", "event_type": "dns", "src_ip": "192.168.1.19", "dest_ip": "8.8.8.8", "dns": {"rrname": "youtube.com", "rcode": "NOERROR"}}
+{"timestamp": "2026-12-08T00:38:14.168504+0000", "event_type": "alert", "src_ip": "192.168.1.32", "dest_ip": "8.8.8.20", "alert": {"signature": "ET POLICY Suspicious User-Agent", "severity": 3, "category": "Potential Corporate Privacy Violation"}}
+{"timestamp": "2026-12-08T00:38:32.168504+0000", "event_type": "alert", "src_ip": "192.168.1.11", "dest_ip": "8.8.8.64", "alert": {"signature": "ET POLICY Suspicious User-Agent", "severity": 3, "category": "Potential Corporate Privacy Violation"}}
+{"timestamp": "2026-12-08T00:38:41.168504+0000", "event_type": "dns", "src_ip": "192.168.1.41", "dest_ip": "8.8.8.8", "dns": {"rrname": "yandex.ru", "rcode": "NOERROR"}}
+{"timestamp": "2026-12-08T00:38:53.168504+0000", "event_type": "dns", "src_ip": "192.168.1.65", "dest_ip": "8.8.8.8", "dns": {"rrname": "vk.com", "rcode": "NOERROR"}}
+{"timestamp": "2026-12-08T00:38:56.168504+0000", "event_type": "dns", "src_ip": "192.168.1.64", "dest_ip": "8.8.8.8", "dns": {"rrname": "youtube.com", "rcode": "NOERROR"}}
+{"timestamp": "2026-12-08T00:39:38.168504+0000", "event_type": "alert", "src_ip": "192.168.1.16", "dest_ip": "8.8.8.2", "alert": {"signature": "ET TROJAN Possible C2", "severity": 1, "category": "A Network Trojan was detected"}}
+{"timestamp": "2026-12-08T00:40:17.168504+0000", "event_type": "dns", "src_ip": "45.33.32.156", "dest_ip": "8.8.8.8", "dns": {"rrname": "botnet-cc.net", "rcode": "NOERROR"}}
+{"timestamp": "2026-12-08T00:40:51.168504+0000", "event_type": "dns", "src_ip": "192.168.1.26", "dest_ip": "8.8.8.8", "dns": {"rrname": "youtube.com", "rcode": "NOERROR"}}
+{"timestamp": "2026-12-08T00:41:17.168504+0000", "event_type": "http", "src_ip": "192.168.1.18", "dest_ip": "93.184.216.76", "http": {"hostname": "youtube.com", "method": "GET", "status": 200}}
+{"timestamp": "2026-12-08T00:41:52.168504+0000", "event_type": "dns", "src_ip": "192.168.1.76", "dest_ip": "8.8.8.8", "dns": {"rrname": "microsoft.com", "rcode": "NOERROR"}}
+{"timestamp": "2026-12-08T00:42:01.168504+0000", "event_type": "dns", "src_ip": "192.168.1.43", "dest_ip": "8.8.8.8", "dns": {"rrname": "vk.com", "rcode": "NOERROR"}}
