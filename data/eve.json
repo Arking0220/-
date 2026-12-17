@@ -1,0 +1,4 @@
+{"timestamp": "2026-12-13T10:00:00", "event_type": "dns", "src_ip": "192.168.1.10", "dest_ip": "8.8.8.8", "dns_query": "google.com"}
+{"timestamp": "2026-12-13T10:01:00", "event_type": "dns", "src_ip": "192.168.1.20", "dest_ip": "8.8.8.8", "dns_query": "example.com"}
+{"timestamp": "2026-12-13T10:02:00", "event_type": "alert", "src_ip": "192.168.1.105", "dest_ip": "192.168.1.1", "alert": "Suspicious network activity"}
+{"timestamp": "2026-12-13T10:03:00", "event_type": "dns", "src_ip": "192.168.1.105", "dest_ip": "8.8.8.8", "dns_query": "suspicious-domain.example"}
