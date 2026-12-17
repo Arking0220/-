@@ -1,0 +1,16 @@
+{
+    "total_events": 4,
+    "suspicious_ips": [
+        "192.168.1.105"
+    ],
+    "threats": [
+        {
+            "ip": "192.168.1.105",
+            "malicious": 0,
+            "suspicious": 0,
+            "harmless": 56,
+            "undetected": 36
+        }
+    ],
+    "blocked_ips": []
+}
